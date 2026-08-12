@@ -1,16 +1,38 @@
-## Hi there 👋
+👋 Hi, I'm Osama Ouda
+💻 Software Engineer
 
-<!--
-**osamadijdjd/osamadijdjd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Osama Ouda, a Software Engineer with experience in software development and web technologies.
 
-Here are some ideas to get you started:
+🛠️ Skills
+Programming Languages
+C++
+Java
+JavaScript
+Web Development
+HTML5
+CSS3
+JavaScript
+Concepts
+Object-Oriented Programming (OOP)
+Data Structures & Algorithms
+Problem Solving
+Software Development
+🚀 About Me
+💻 Software Engineer
+🧑‍💻 Experienced with C++ and Java
+🌐 Experienced in HTML, CSS, and JavaScript
+📚 Always learning new technologies
+🔨 Interested in building useful and efficient software
+📂 Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Here you can find some of my projects:
+
+Project 1
+Project 2
+Project 3
+📫 Contact
+GitHub: Osama Ouda
+LinkedIn: Osama Ouda
+Email: your-email@example.com
+
+⭐️ Thanks for visiting my profile!
