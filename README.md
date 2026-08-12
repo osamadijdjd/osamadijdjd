@@ -1,38 +1,49 @@
-👋 Hi, I'm Osama Ouda
-💻 Software Engineer
+# 👋 Hi, I'm Osama Ouda
 
-I'm Osama Ouda, a Software Engineer with experience in software development and web technologies.
+## 💻 Software Engineer
 
-🛠️ Skills
-Programming Languages
-C++
-Java
-JavaScript
-Web Development
-HTML5
-CSS3
-JavaScript
-Concepts
-Object-Oriented Programming (OOP)
-Data Structures & Algorithms
-Problem Solving
-Software Development
-🚀 About Me
-💻 Software Engineer
-🧑‍💻 Experienced with C++ and Java
-🌐 Experienced in HTML, CSS, and JavaScript
-📚 Always learning new technologies
-🔨 Interested in building useful and efficient software
-📂 Projects
+I'm **Osama Ouda**, a Software Engineer passionate about software development and learning new technologies.
 
-Here you can find some of my projects:
+## 🛠️ Skills
 
-Project 1
-Project 2
-Project 3
-📫 Contact
-GitHub: Osama Ouda
-LinkedIn: Osama Ouda
-Email: your-email@example.com
+### Programming Languages
+- C++
+- Java
+- JavaScript
+
+### Web Development
+- HTML5
+- CSS3
+- JavaScript
+
+### Concepts
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms
+- Problem Solving
+- Software Development
+
+## 🚀 About Me
+
+- 💻 Software Engineer
+- 🧑‍💻 Experienced in C++ and Java
+- 🌐 Experienced in HTML, CSS, and JavaScript
+- 📚 Always learning new technologies
+- 🔨 Interested in building useful and efficient software
+
+## 📂 Projects
+
+Some of my projects:
+
+- 🔹 Project 1
+- 🔹 Project 2
+- 🔹 Project 3
+
+## 📫 Contact Me
+
+- 📧 Email: `your-email@example.com`
+- 💼 LinkedIn: `your-linkedin-profile`
+- 🐙 GitHub: `https://github.com/your-username`
+
+---
 
 ⭐️ Thanks for visiting my profile!
